@@ -1,14 +1,28 @@
 {
- "nakit": 18.0,
+ "nakit": 14.174940458498025,
  "acik": {
-  "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump": {
-   "ad": "2028",
-   "fiyat": 0.000253,
-   "zaman": 1798571560.9046605
+  "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": {
+   "ad": "QUINNIE",
+   "fiyat": 0.000206,
+   "zaman": 1798591776.0824487
+  },
+  "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump": {
+   "ad": "AI",
+   "fiyat": 0.0001314,
+   "zaman": 1798591776.0824487
   }
  },
- "kapali": [],
+ "kapali": [
+  {
+   "ad": "2028",
+   "adres": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
+   "getiri": -0.913,
+   "neden": "zarar durdur"
+  }
+ ],
  "gorulen": [
-  "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump"
+  "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
+  "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
+  "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump"
  ]
 }
