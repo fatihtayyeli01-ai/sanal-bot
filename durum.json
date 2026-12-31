@@ -1,15 +1,20 @@
 {
- "nakit": 13.29395508885925,
+ "nakit": 12.404630257290432,
  "acik": {
-  "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": {
-   "ad": "MM",
-   "fiyat": 0.0002078,
-   "zaman": 1798644799.3538837
-  },
   "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump": {
    "ad": "WIFYEAR",
    "fiyat": 0.000115,
    "zaman": 1798666690.247368
+  },
+  "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump": {
+   "ad": "AINY",
+   "fiyat": 0.0002929,
+   "zaman": 1798682388.8727272
+  },
+  "BCqeEs2ksKBKtTCJ1Y3FzBj5KeCNi88i2pmrZFbUpump": {
+   "ad": "PENN",
+   "fiyat": 0.0001456,
+   "zaman": 1798682388.8727272
   }
  },
  "kapali": [
@@ -36,6 +41,12 @@
    "adres": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
    "getiri": -0.485,
    "neden": "zarar durdur"
+  },
+  {
+   "ad": "MM",
+   "adres": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+   "getiri": 0.555,
+   "neden": "kâr al"
   }
  ],
  "gorulen": [
@@ -44,6 +55,8 @@
   "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
   "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
   "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-  "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump"
+  "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump",
+  "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump",
+  "BCqeEs2ksKBKtTCJ1Y3FzBj5KeCNi88i2pmrZFbUpump"
  ]
 }
