@@ -1,10 +1,15 @@
 {
- "nakit": 10.845439791898968,
+ "nakit": 7.752201960671901,
  "acik": {
-  "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": {
-   "ad": "faucet",
-   "fiyat": 0.0004906,
-   "zaman": 1798708584.1722965
+  "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump": {
+   "ad": "2027",
+   "fiyat": 0.0001536,
+   "zaman": 1798737686.1077096
+  },
+  "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": {
+   "ad": "2027",
+   "fiyat": 0.0001599,
+   "zaman": 1798737686.1077096
   }
  },
  "kapali": [
@@ -55,6 +60,12 @@
    "adres": "BCqeEs2ksKBKtTCJ1Y3FzBj5KeCNi88i2pmrZFbUpump",
    "getiri": -0.992,
    "neden": "zarar durdur"
+  },
+  {
+   "ad": "faucet",
+   "adres": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+   "getiri": -0.547,
+   "neden": "zarar durdur"
   }
  ],
  "gorulen": [
@@ -66,6 +77,8 @@
   "FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump",
   "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump",
   "BCqeEs2ksKBKtTCJ1Y3FzBj5KeCNi88i2pmrZFbUpump",
-  "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump"
+  "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+  "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
+  "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump"
  ]
 }
