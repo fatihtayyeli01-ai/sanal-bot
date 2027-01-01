@@ -1,6 +1,12 @@
 {
- "nakit": 7.807628485326154,
- "acik": {},
+ "nakit": 5.807628485326154,
+ "acik": {
+  "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": {
+   "ad": "FART",
+   "fiyat": 0.0001099,
+   "zaman": 1798802938.5986362
+  }
+ },
  "kapali": [
   {
    "ad": "2028",
@@ -87,6 +93,7 @@
   "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
   "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
   "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump",
-  "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg"
+  "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
+  "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe"
  ]
 }
