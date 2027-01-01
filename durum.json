@@ -1,10 +1,20 @@
 {
- "nakit": 5.807628485326154,
+ "nakit": 1.8076284853261537,
  "acik": {
   "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": {
    "ad": "FART",
    "fiyat": 0.0001099,
    "zaman": 1798802938.5986362
+  },
+  "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": {
+   "ad": "LM",
+   "fiyat": 0.000336,
+   "zaman": 1798829978.3260303
+  },
+  "GJK5PQrm8N2nuLJgQTS9ovezKvd2YNRLZKEvD974pump": {
+   "ad": "Quake",
+   "fiyat": 0.0001109,
+   "zaman": 1798829978.3260303
   }
  },
  "kapali": [
@@ -94,6 +104,8 @@
   "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
   "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump",
   "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
-  "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe"
+  "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+  "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+  "GJK5PQrm8N2nuLJgQTS9ovezKvd2YNRLZKEvD974pump"
  ]
 }
