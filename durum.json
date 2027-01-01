@@ -1,17 +1,6 @@
 {
- "nakit": 5.766606733655015,
- "acik": {
-  "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump": {
-   "ad": "2027",
-   "fiyat": 0.0001536,
-   "zaman": 1798737686.1077096
-  },
-  "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg": {
-   "ad": "Optimi",
-   "fiyat": 9.085e-05,
-   "zaman": 1798757054.7803652
-  }
- },
+ "nakit": 7.807628485326154,
+ "acik": {},
  "kapali": [
   {
    "ad": "2028",
@@ -71,6 +60,18 @@
    "ad": "2027",
    "adres": "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump",
    "getiri": -0.993,
+   "neden": "zarar durdur"
+  },
+  {
+   "ad": "2027",
+   "adres": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
+   "getiri": -0.439,
+   "neden": "zarar durdur"
+  },
+  {
+   "ad": "Optimi",
+   "adres": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
+   "getiri": -0.54,
    "neden": "zarar durdur"
   }
  ],
