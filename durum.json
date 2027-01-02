@@ -1,20 +1,15 @@
 {
- "nakit": 1.8076284853261537,
+ "nakit": 0.3314761126141792,
  "acik": {
-  "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": {
-   "ad": "FART",
-   "fiyat": 0.0001099,
-   "zaman": 1798802938.5986362
-  },
   "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": {
    "ad": "LM",
    "fiyat": 0.000336,
    "zaman": 1798829978.3260303
   },
-  "GJK5PQrm8N2nuLJgQTS9ovezKvd2YNRLZKEvD974pump": {
-   "ad": "Quake",
-   "fiyat": 0.0001109,
-   "zaman": 1798829978.3260303
+  "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": {
+   "ad": "WAR",
+   "fiyat": 0.0002532,
+   "zaman": 1798850178.1834238
   }
  },
  "kapali": [
@@ -89,6 +84,18 @@
    "adres": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
    "getiri": -0.54,
    "neden": "zarar durdur"
+  },
+  {
+   "ad": "FART",
+   "adres": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+   "getiri": -0.749,
+   "neden": "zarar durdur"
+  },
+  {
+   "ad": "Quake",
+   "adres": "GJK5PQrm8N2nuLJgQTS9ovezKvd2YNRLZKEvD974pump",
+   "getiri": -0.989,
+   "neden": "zarar durdur"
   }
  ],
  "gorulen": [
@@ -106,6 +113,7 @@
   "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
   "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
   "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-  "GJK5PQrm8N2nuLJgQTS9ovezKvd2YNRLZKEvD974pump"
+  "GJK5PQrm8N2nuLJgQTS9ovezKvd2YNRLZKEvD974pump",
+  "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump"
  ]
 }
