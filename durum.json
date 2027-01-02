@@ -1,17 +1,6 @@
 {
- "nakit": 0.3314761126141792,
- "acik": {
-  "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": {
-   "ad": "LM",
-   "fiyat": 0.000336,
-   "zaman": 1798829978.3260303
-  },
-  "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": {
-   "ad": "WAR",
-   "fiyat": 0.0002532,
-   "zaman": 1798850178.1834238
-  }
- },
+ "nakit": 1.3188398186060546,
+ "acik": {},
  "kapali": [
   {
    "ad": "2028",
@@ -95,6 +84,18 @@
    "ad": "Quake",
    "adres": "GJK5PQrm8N2nuLJgQTS9ovezKvd2YNRLZKEvD974pump",
    "getiri": -0.989,
+   "neden": "zarar durdur"
+  },
+  {
+   "ad": "LM",
+   "adres": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "getiri": -0.642,
+   "neden": "zarar durdur"
+  },
+  {
+   "ad": "WAR",
+   "adres": "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump",
+   "getiri": -0.864,
    "neden": "zarar durdur"
   }
  ],
